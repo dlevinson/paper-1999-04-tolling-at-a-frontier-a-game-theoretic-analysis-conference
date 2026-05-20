@@ -1,0 +1,22 @@
+,Tau,OldTau,Uij,CNij,CCVij,CCFij,Rij,Welfare,Revenue,Cost,Consumers Surplus,Profit
+"NonCooperative (Toll, Toll)",0.700000004958512,0.700000004958512,=-EXP(alpha*(Tau+OldTau+zeta))*Beta/(alpha^3*psi^2),=-Phi*EXP(alpha*(Tau+OldTau+zeta))*Beta/(alpha^3*psi^3),=EXP(alpha*(Tau+OldTau+zeta))*Theta*Beta/(alpha^2*psi^2),=kappa,=EXP(alpha*(Tau+OldTau+zeta))*Tau*Beta/(alpha^2*psi^2),=Profit+Utility,=2*H2,=G2+2*F2+2*E2,=D2,=Revenue-Cost
+"NonCooperative (Toll, Tax)",0.700000004958672,0,=-EXP(alpha*(Tau+OldTau+zeta))*Beta/(alpha^3*psi^2),=-Phi*EXP(alpha*(Tau+OldTau+zeta))*Beta/(alpha^3*psi^3),=EXP(alpha*(Tau+OldTau+zeta))*Theta*Beta/(alpha^2*psi^2),=kappa,=EXP(alpha*(Tau+OldTau+zeta))*Tau*Beta/(alpha^2*psi^2),=Profit+Utility,=2*H3,=G3+2*F3+2*E3,=D3,=Revenue-Cost
+"NonCooperative (Tax, Toll)",0,=B3,=-EXP(alpha*(Tau+OldTau+zeta))*Beta/(alpha^3*psi^2),=-Phi*EXP(alpha*(Tau+OldTau+zeta))*Beta/(alpha^3*psi^3),0,0,=EXP(alpha*(Tau+OldTau+zeta))*Tau*Beta/(alpha^2*psi^2),=Profit+Utility,=2*H4,=G4+2*F4+2*E4,=D4,=Revenue-Cost
+All-Tax,0,0,=-EXP(alpha*(Tau+OldTau+zeta))*Beta/(alpha^3*psi^2),=-Phi*EXP(alpha*(Tau+OldTau+zeta))*Beta/(alpha^3*psi^3),0,0,=EXP(alpha*(Tau+OldTau+zeta))*Tau*Beta/(alpha^2*psi^2),=Profit+Utility,=2*H5,=G5+2*F5+2*E5,=D5,=Revenue-Cost
+Cooperative,0.2,=Tau,=-EXP(alpha*(Tau+OldTau+zeta))*Beta/(alpha^3*psi^2),=-Phi*EXP(alpha*(Tau+OldTau+zeta))*Beta/(alpha^3*psi^3),=EXP(alpha*(Tau+OldTau+zeta))*Theta*Beta/(alpha^2*psi^2),=kappa,=EXP(alpha*(Tau+OldTau+zeta))*Tau*Beta/(alpha^2*psi^2),=Profit+Utility,=2*H6,=G6+2*F6+2*E6,=D6,=Revenue-Cost
+,WELFARE,,J1
+,,,Tax,Toll
+,J0,Tax,=I5,=I4,,x,z
+,,Toll,=I3,=I2,,y,w
+(y-x)/(y-w),(1),=(y-x)/(y-w)
+(y-x)/(x-z),(2),=(y-x)/(x-z)
+(w-z)/(y-w),(3),=(w-z)/(y-w)
+(w-z)/(x-z),(4),=(w-z)/(x-z)
+,PROFIT,,J1
+,,,Tax,Toll
+,J0,Tax,=M5,=M4,,xp,zp
+,,Toll,=M3,=M2,,yp,wp
+(y-x)/(y-w),(1),=(yp-xp)/(yp-wp)
+(y-x)/(x-z),(2),=(yp-xp)/(xp-zp)
+(w-z)/(y-w),(3),=(wp-zp)/(yp-wp)
+(w-z)/(x-z),(4),=(wp-zp)/(xp-zp)

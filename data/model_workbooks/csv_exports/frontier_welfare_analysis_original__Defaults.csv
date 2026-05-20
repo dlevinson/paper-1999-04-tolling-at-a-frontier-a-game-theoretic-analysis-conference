@@ -1,0 +1,17 @@
+,Values in Model
+Beta,180
+Theta,0.08
+Gamma,0
+Phi,0.018
+alpha,-1
+psi,0.15
+zeta,1.23
+kappa,90
+omega,=Beta*EXP(alpha*zeta)/(psi^2*alpha^2)
+MeanLengthWestSide,=1/psi
+SOLVE-TOLL
+=-(2*Phi+psi-2*alpha*Theta*psi)/(2*alpha*psi),W-NONC
+=-(Phi-alpha*Theta*psi)/(alpha*psi),W-COOP
+=-(Phi+psi-alpha*Theta*psi)/(alpha*psi),Profit-NONC
+=-(2*Phi+psi-2*alpha*Theta*psi)/(2*alpha*psi),Profit-COOP
+=Theta-Phi/(alpha*psi)+(1/(2*alpha))*LN(-(1/Beta)*(kappa*alpha^3*psi^2)*((EXP(-alpha*(zeta+2*Theta)+2*Phi/psi)))),COST-RECOVERY,,=Theta-Phi/(alpha*psi),=(1/(2*alpha)),=EXP(-alpha*(zeta+2*Theta+2*Phi/psi)),=-(1/Beta)*(kappa*alpha^3*psi^2),=D18+E18*LOG(F18*G18)

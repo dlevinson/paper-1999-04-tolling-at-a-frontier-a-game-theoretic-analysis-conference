@@ -1,0 +1,9 @@
+,N,,r(N),LN(N),,CS,alpha,-1,P(N)
+,1,,=LN(N/omega)/(alpha),=LN(N),=((-1-q*alpha+LN(N)+LOG(1/omega))),=(N*(-1-q*alpha+LN(N)+LOG(1/omega)))/alpha,omega,2500,=-1*N+omega,,=-(-1-q*alpha+LOG(1/omega))/alpha,=(N*(-1-q*alpha+LOG(N/omega)))/alpha,=L2+M2
+,1,,=LN(N/omega)/(alpha),=LN(N),=((-1-q*alpha+LN(N)+LOG(1/omega))),=(N*(-1-q*alpha+LN(N)+LOG(1/omega)))/alpha,q,0,=-1*N+omega,,=-(-1-q*alpha+LOG(1/omega))/alpha,=(N*(-1-q*alpha+LOG(N/omega)))/alpha,=L3+M3
+,10,,=LN(N/omega)/(alpha),=LN(N),=((-1-q*alpha+LN(N)+LOG(1/omega))),=(N*(-1-q*alpha+LN(N)+LOG(1/omega)))/alpha,r,0,=-1*N+omega,,=-(-1-q*alpha+LOG(1/omega))/alpha,=(N*(-1-q*alpha+LOG(N/omega)))/alpha,=L4+M4
+,100,,=LN(N/omega)/(alpha),=LN(N),=((-1-q*alpha+LN(N)+LOG(1/omega))),=(N*(-1-q*alpha+LN(N)+LOG(1/omega)))/alpha,,,=-1*N+omega,,=-(-1-q*alpha+LOG(1/omega))/alpha,=(N*(-1-q*alpha+LOG(N/omega)))/alpha,=L5+M5
+,1000,,=LN(N/omega)/(alpha),=LN(N),=((-1-q*alpha+LN(N)+LOG(1/omega))),=(N*(-1-q*alpha+LN(N)+LOG(1/omega)))/alpha,,,=-1*N+omega,,=-(-1-q*alpha+LOG(1/omega))/alpha,=(N*(-1-q*alpha+LOG(N/omega)))/alpha,=L6+M6
+,2000,,=LN(N/omega)/(alpha),=LN(N),=((-1-q*alpha+LN(N)+LOG(1/omega))),=(N*(-1-q*alpha+LN(N)+LOG(1/omega)))/alpha,,,=-1*N+omega,,=-(-1-q*alpha+LOG(1/omega))/alpha,=(N*(-1-q*alpha+LOG(N/omega)))/alpha,=L7+M7
+,2400,,=LN(N/omega)/(alpha),=LN(N),=((-1-q*alpha+LN(N)+LOG(1/omega))),=(N*(-1-q*alpha+LN(N)+LOG(1/omega)))/alpha,,,=-1*N+omega,,=-(-1-q*alpha+LOG(1/omega))/alpha,=(N*(-1-q*alpha+LOG(N/omega)))/alpha,=L8+M8
+,2500,,=LN(N/omega)/(alpha),=LN(N),=((-1-q*alpha+LN(N)+LOG(1/omega))),=(N*(-1-q*alpha+LN(N)+LOG(1/omega)))/alpha,,,=-1*N+omega,,=-(-1-q*alpha+LOG(1/omega))/alpha,=(N*(-1-q*alpha+LOG(N/omega)))/alpha,=L9+M9
