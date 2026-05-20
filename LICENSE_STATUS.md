@@ -1,6 +1,6 @@
 # License Status: Tolling at a Frontier: A Game Theoretic Analysis
 
-Generated: 2026-05-20 13:10:44 AEST
+Generated: 2026-05-20 13:31:26 AEST
 
 Recorded license/access note from the verified audit row: Author-created model assets appear suitable for public release with an explicit repository license/provenance note; paper reference files are reference-only unless rights review clears public inclusion.
 
