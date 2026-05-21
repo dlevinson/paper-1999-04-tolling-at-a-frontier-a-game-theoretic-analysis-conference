@@ -8,7 +8,7 @@
 
 ## Archive Status
 
-This is a READY-TO-UPLOAD/PUBLIC model-code package. The inspected paper is a theoretical/game-theoretic tolling model, not a raw empirical-data paper. The useful reproducibility assets are the author-created Mathematica 3.0 notebooks and Excel workbooks that implement the welfare, profit, cost-recovery, demand, and sensitivity calculations.
+This is a UPLOADED model-code package. The inspected paper is a theoretical/game-theoretic tolling model, not a raw empirical-data paper. The useful reproducibility assets are the author-created Mathematica 3.0 notebooks and Excel workbooks that implement the welfare, profit, cost-recovery, demand, and sensitivity calculations.
 
 The public upload boundary is the model notebooks, model workbooks, modernized sidecars, and documentation. The paper files are retained here for audit convenience and should be omitted from a public GitHub repository unless rights review clears them.
 
@@ -44,7 +44,7 @@ Generated: 2026-05-17 06:41:09 AEST
 
 Generated: 2026-05-22 07:46:52 AEST
 
-- Pipeline: `READY-TO-UPLOAD/PUBLIC`
+- Pipeline: `UPLOADED`
 - Sidecars added/updated: `PACKAGE_STATUS.md`, `PACKAGE_MANIFEST.csv`, `LICENSE_STATUS.md`.
 - Public paper-package repositories include `paper/` PDF reference copies by owner decision; publisher takedown requests can be handled later if they arise.
 - Final GitHub upload should use the manifest include statuses and the license-status note.
