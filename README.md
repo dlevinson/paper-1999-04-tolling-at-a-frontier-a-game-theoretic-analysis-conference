@@ -1,5 +1,9 @@
 # Tolling at a Frontier: A Game Theoretic Analysis
 
+## Contribution
+
+This paper uses game theory to explain how neighboring jurisdictions choose between taxes and boundary tolls and how they set toll levels under welfare, profit, and cost-recovery objectives. It shows why one-shot competition can produce mutually costly tolling while repeated interaction can sustain lower-cost tax cooperation and revenue sharing.
+
 ## Bibliographic Information
 
 - Row ID: `paper-1999-04`
